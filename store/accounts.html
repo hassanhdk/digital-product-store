@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accounts - GameHub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/accounts.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">GameHub</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="accounts.html" class="active">Accounts</a></li>
+                <li><a href="subscriptions.html">Subscriptions</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="cart.html" class="cart-icon">
+                    <span>🛒</span>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="accounts-container">
+        <h1>Premium Game Accounts</h1>
+        <p class="subtitle">Buy authentic, verified game accounts</p>
+
+        <div class="accounts-grid">
+            <div class="account-card">
+                <div class="account-badge">Verified</div>
+                <img src="/placeholder.svg?height=200&width=200" alt="Fortnite">
+                <h3>Fortnite Elite Account</h3>
+                <p class="desc">Level 500+ with 500+ V-Bucks</p>
+                <p class="price">$79.99</p>
+                <button class="btn btn-primary" onclick="addToCart('Fortnite Elite Account', 79.99)">Buy Now</button>
+            </div>
+
+            <div class="account-card">
+                <div class="account-badge">Hot</div>
+                <img src="/placeholder.svg?height=200&width=200" alt="Valorant">
+                <h3>Valorant Master Account</h3>
+                <p class="desc">Ranked Master Tier + 50 Skins</p>
+                <p class="price">$99.99</p>
+                <button class="btn btn-primary" onclick="addToCart('Valorant Master Account', 99.99)">Buy Now</button>
+            </div>
+
+            <div class="account-card">
+                <div class="account-badge">Verified</div>
+                <img src="/placeholder.svg?height=200&width=200" alt="League of Legends">
+                <h3>League of Legends Diamond</h3>
+                <p class="desc">Diamond Rank + 200+ Skins</p>
+                <p class="price">$89.99</p>
+                <button class="btn btn-primary" onclick="addToCart('League of Legends Diamond', 89.99)">Buy Now</button>
+            </div>
+
+            <div class="account-card">
+                <div class="account-badge">New</div>
+                <img src="/placeholder.svg?height=200&width=200" alt="Steam">
+                <h3>Steam Premium Library</h3>
+                <p class="desc">100+ AAA Games Collection</p>
+                <p class="price">$149.99</p>
+                <button class="btn btn-primary" onclick="addToCart('Steam Premium Library', 149.99)">Buy Now</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="contact.html">Live Chat</a></li>
+                    <li><a href="contact.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">Discord</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 GameHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

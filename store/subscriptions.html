@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscriptions - GameHub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/subscriptions.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">GameHub</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="accounts.html">Accounts</a></li>
+                <li><a href="subscriptions.html" class="active">Subscriptions</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="cart.html" class="cart-icon">
+                    <span>🛒</span>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="subscriptions-container">
+        <h1>Premium Subscriptions</h1>
+        <p class="subtitle">Choose the perfect plan for your gaming needs</p>
+
+        <div class="billing-toggle">
+            <label>Monthly</label>
+            <input type="checkbox" id="billing-toggle" onchange="updatePricing()">
+            <label>Annually (Save 20%)</label>
+        </div>
+
+        <div class="subscriptions-grid">
+            <div class="sub-card">
+                <h3>Starter</h3>
+                <p class="price"><span id="starter-price">$9.99</span>/month</p>
+                <ul class="features">
+                    <li>Access to 50+ games</li>
+                    <li>Monthly updates</li>
+                    <li>Basic support</li>
+                    <li>1 device</li>
+                </ul>
+                <button class="btn btn-outline" onclick="addToCart('Starter Plan', 9.99)">Choose Plan</button>
+            </div>
+
+            <div class="sub-card featured">
+                <div class="popular-badge">Most Popular</div>
+                <h3>Pro</h3>
+                <p class="price"><span id="pro-price">$19.99</span>/month</p>
+                <ul class="features">
+                    <li>Access to 200+ games</li>
+                    <li>Priority updates</li>
+                    <li>24/7 support</li>
+                    <li>5 devices</li>
+                    <li>Exclusive cosmetics</li>
+                </ul>
+                <button class="btn btn-primary" onclick="addToCart('Pro Plan', 19.99)">Choose Plan</button>
+            </div>
+
+            <div class="sub-card">
+                <h3>Elite</h3>
+                <p class="price"><span id="elite-price">$29.99</span>/month</p>
+                <ul class="features">
+                    <li>All games included</li>
+                    <li>Day one access</li>
+                    <li>VIP support</li>
+                    <li>Unlimited devices</li>
+                    <li>Premium cosmetics</li>
+                    <li>Monthly bonus</li>
+                </ul>
+                <button class="btn btn-outline" onclick="addToCart('Elite Plan', 29.99)">Choose Plan</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="contact.html">Live Chat</a></li>
+                    <li><a href="contact.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">Discord</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 GameHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/subscriptions.js"></script>
+</body>
+</html>

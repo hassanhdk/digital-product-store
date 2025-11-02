@@ -1,0 +1,91 @@
+.accounts-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.accounts-container h1 {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+}
+
+.accounts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.account-card {
+  background: var(--dark);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.account-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--primary);
+  box-shadow: 0 15px 40px rgba(168, 85, 247, 0.2);
+}
+
+.account-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--accent);
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.account-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  border: 2px solid var(--primary);
+}
+
+.account-card h3 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.desc {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.account-card .price {
+  font-size: 1.8rem;
+  color: var(--secondary);
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .accounts-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .accounts-grid {
+    grid-template-columns: 1fr;
+  }
+}
